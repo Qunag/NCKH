@@ -1,0 +1,36 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+venv/
+.venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Output files
+outputs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data (optional - remove if you want to commit sample data)
+data/invoices/*.pdf
+data/contracts/*.pdf

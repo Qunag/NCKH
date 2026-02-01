@@ -1,0 +1,36 @@
+{
+  "CONTRACT-2024-A": {
+    "contract_id": "CONTRACT-2024-A",
+    "vendor_name": "ABC Company",
+    "valid_from": "2024-01-01",
+    "valid_to": "2024-12-31",
+    "pricing_terms": [
+      {"item": "Item 1", "agreed_unit_price": 100.0, "min_quantity": 1},
+      {"item": "Item 2", "agreed_unit_price": 50.0, "min_quantity": 5}
+    ],
+    "legal_clauses": [
+      "Payment terms: Net 30 days",
+      "Delivery within 5 business days",
+      "Penalty for late delivery: 1% per day",
+      "Force majeure clause applies"
+    ],
+    "status": "active"
+  },
+  "CONTRACT-2024-B": {
+    "contract_id": "CONTRACT-2024-B",
+    "vendor_name": "XYZ Corporation",
+    "valid_from": "2024-03-01",
+    "valid_to": "2025-02-28",
+    "pricing_terms": [
+      {"item": "Service A", "agreed_unit_price": 500.0, "min_quantity": 1},
+      {"item": "Service B", "agreed_unit_price": 250.0, "min_quantity": 2}
+    ],
+    "legal_clauses": [
+      "Payment terms: Net 15 days",
+      "Service delivery: within 48 hours",
+      "SLA: 99.9% uptime guarantee",
+      "Termination: 30 days notice required"
+    ],
+    "status": "active"
+  }
+}
